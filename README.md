@@ -96,15 +96,6 @@ motto:       "Life Long Learning"
 
 - **Bachelor of Computer Science** — Norton University · 2023 – Present
 
-## 📊 GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sokhin-devops&show_icons=true&count_private=true&hide_border=true&theme=default&title_color=2563EB&icon_color=2563EB" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sokhin-devops&layout=compact&hide_border=true&theme=default&title_color=2563EB" />
-
-</div>
-
 ---
 
 <div align="center">
